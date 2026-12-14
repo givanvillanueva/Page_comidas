@@ -1,0 +1,13 @@
+{
+  "name": "comidas-equipo",
+  "version": "1.0.0-beta",
+  "versionNombre": "beta 1.0",
+  "description": "Pedidos de comida del equipo, histórico, tiendita y tandas. Sin dependencias; datos en CSV.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,11 @@
+services:
+  comidas:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - ADMIN_PIN=cambia-este-pin
+      - TZ=America/Merida
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

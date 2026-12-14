@@ -1,0 +1,18 @@
+# Despliegue en Render (https://render.com): New > Blueprint y apunta a este repo.
+services:
+  - type: web
+    name: comidas-equipo
+    runtime: node
+    plan: starter
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: ADMIN_PIN
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: datos
+      mountPath: /var/data
+      sizeGB: 1

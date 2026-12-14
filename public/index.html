@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comidas del equipo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div id="fx" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🍽️</span>
+      <div>
+        <h1>Comidas</h1>
+        <small id="equipo">…</small>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <a href="#hoy" data-tab="hoy"><span class="tab-ico">🍗</span><span>Pedido de hoy</span></a>
+      <a href="#historico" data-tab="historico"><span class="tab-ico">📊</span><span>Histórico</span></a>
+      <a href="#tiendita" data-tab="tiendita"><span class="tab-ico">🥖</span><span id="tab-tiendita">Tiendita</span></a>
+      <a href="#tandas" data-tab="tandas"><span class="tab-ico">🎉</span><span>Tandas</span></a>
+      <a href="#ajustes" data-tab="ajustes"><span class="tab-ico">⚙️</span><span>Ajustes</span></a>
+    </nav>
+    <div class="top-actions">
+      <label class="me" title="Quién eres (se recuerda en este navegador)">
+        <span>Soy</span>
+        <select id="me"></select>
+      </label>
+      <button class="icon-btn" id="btn-admin" title="Modo administrador">🔒</button>
+      <button class="icon-btn" id="btn-theme" title="Cambiar tema">🌓</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= HOY ======================= -->
+    <section id="view-hoy" class="view" hidden>
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true"><span>🍗</span><span>🥗</span><span>🌮</span><span>🍝</span><span>🥑</span></div>
+        <div class="hero-main">
+          <div class="eyebrow" id="hoy-saludo">¡Hola!</div>
+          <h2 class="hero-title">¿Qué se te antoja hoy?</h2>
+          <div class="day-nav">
+            <button class="icon-btn glass" data-day="-1" title="Día anterior">‹</button>
+            <input type="date" id="hoy-fecha" class="glass">
+            <button class="icon-btn glass" data-day="1" title="Día siguiente">›</button>
+            <button class="btn glass sm" id="hoy-ir">Hoy</button>
+          </div>
+        </div>
+        <div class="hero-side">
+          <span id="hoy-estado" class="pill">…</span>
+          <div class="countdown" id="hoy-countdown-box">
+            <div class="countdown-num" id="hoy-countdown"></div>
+            <div class="progress"><span id="hoy-progress"></span></div>
+          </div>
+          <button class="btn glass sm admin-only" id="hoy-toggle">Cerrar pedido</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <form id="form-pedido" class="card" autocomplete="off">
+          <h2 id="form-pedido-titulo"><span class="h-ico">📝</span>Haz tu pedido</h2>
+          <div class="fields">
+            <label>Nombre *<select name="nombre" required></select></label>
+            <label>Lugar *<select name="lugar" required></select></label>
+            <div class="chips span-2" id="lugar-chips" role="group" aria-label="Elige lugar"></div>
+            <label>Orden *<select name="orden" required></select></label>
+            <label>Forma de pago *<select name="pago" required></select></label>
+            <label class="span-2">Comida *<input name="comida" list="dl-comidas" required placeholder="Ej. Pechuga a la plancha"></label>
+            <label class="span-2">Complemento<input name="complemento" list="dl-complementos" placeholder="Ej. Arroz y frijol"></label>
+            <label class="span-2">Notas<input name="notas" placeholder="Sin cebolla, salsa aparte…"></label>
+          </div>
+          <datalist id="dl-comidas"></datalist>
+          <datalist id="dl-complementos"></datalist>
+          <div class="form-actions">
+            <button type="button" class="btn ghost" id="btn-repetir" title="Llena el formulario con tu último pedido">↺ Repetir mi último</button>
+            <span class="spacer"></span>
+            <button type="button" class="btn ghost" id="btn-cancelar-edicion" hidden>Cancelar</button>
+            <button type="submit" class="btn primary" id="btn-guardar-pedido">Agregar pedido</button>
+          </div>
+          <p class="hint" id="form-pedido-hint"></p>
+        </form>
+
+        <div class="card">
+          <div class="card-head">
+            <h2><span class="h-ico">🧾</span>Resumen para pedir</h2>
+            <div class="dropdown">
+              <button class="btn sm" id="btn-copiar-resumen" aria-haspopup="menu">📋 Copiar para WhatsApp ▾</button>
+              <div class="dropdown-menu" id="copy-menu" role="menu" hidden></div>
+            </div>
+          </div>
+          <div class="kpis small" id="hoy-kpis"></div>
+          <div id="hoy-resumen"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2><span class="h-ico">👥</span>Pedidos del día <span class="muted" id="hoy-count"></span></h2>
+          <span class="muted" id="hoy-faltan"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="tabla-hoy">
+            <thead><tr><th>Nombre</th><th>Lugar</th><th>Orden</th><th>Comida</th><th>Complemento</th><th>Pago</th><th>Pagado</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= HISTÓRICO ======================= -->
+    <section id="view-historico" class="view" hidden>
+      <div class="hero compact">
+        <div class="hero-art" aria-hidden="true"><span>📈</span><span>🍽️</span><span>⭐</span></div>
+        <div class="hero-main">
+          <div class="eyebrow">Histórico</div>
+          <h2 class="hero-title">Así comemos</h2>
+          <p class="hero-sub" id="hist-sub">Todo lo que el equipo ha pedido, en un vistazo.</p>
+        </div>
+      </div>
+      <div class="filters card">
+        <div class="seg" id="hist-rango">
+          <button data-r="30">30 días</button>
+          <button data-r="90">3 meses</button>
+          <button data-r="365">12 meses</button>
+          <button data-r="all">Todo</button>
+        </div>
+        <label>Desde<input type="date" id="hist-desde"></label>
+        <label>Hasta<input type="date" id="hist-hasta"></label>
+        <label>Lugar<select id="hist-lugar"></select></label>
+        <label>Persona<select id="hist-persona"></select></label>
+        <span class="spacer"></span>
+        <a class="btn sm" href="/api/export/pedidos.csv">⬇ Exportar CSV</a>
+      </div>
+
+      <div class="kpis" id="hist-kpis"></div>
+
+      <div class="charts">
+        <div class="card chart-card wide"><h3>📅 Órdenes por mes</h3><div class="chart" id="ch-mes"></div></div>
+        <div class="card chart-card"><h3>📍 Por lugar</h3><div class="chart" id="ch-lugar"></div></div>
+        <div class="card chart-card"><h3>🍛 Platillos más pedidos</h3><div class="chart" id="ch-comida"></div></div>
+        <div class="card chart-card"><h3>🏅 Quién pide más</h3><div class="chart" id="ch-persona"></div></div>
+        <div class="card chart-card"><h3>🗓️ Día de la semana</h3><div class="chart" id="ch-dia"></div></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2><span class="h-ico">🗂️</span>Registros <span class="muted" id="hist-count"></span></h2>
+          <input type="search" id="hist-buscar" placeholder="Buscar comida, complemento, nombre…">
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="tabla-hist">
+            <thead><tr><th>Fecha</th><th>Nombre</th><th>Lugar</th><th>Orden</th><th>Comida</th><th>Complemento</th><th>Pago</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="pager"><button class="btn sm ghost" id="hist-mas">Ver más</button></div>
+      </div>
+    </section>
+
+    <!-- ======================= TIENDITA ======================= -->
+    <section id="view-tiendita" class="view" hidden>
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true"><span>🥖</span><span>🧀</span><span>🥓</span><span>🌶️</span></div>
+        <div class="hero-main">
+          <div class="eyebrow">Tortas recién hechas</div>
+          <h2 class="hero-title" id="tiendita-nombre">Tiendita</h2>
+          <div class="day-nav"><input type="date" id="tienda-fecha" class="glass"></div>
+        </div>
+        <div class="hero-side"><div class="price-tags" id="tienda-precios"></div></div>
+      </div>
+
+      <div class="grid-2">
+        <form id="form-tienda" class="card" autocomplete="off">
+          <h2><span class="h-ico">🥪</span>Pide tu torta</h2>
+          <div class="fields">
+            <label>Nombre *<input name="nombre" list="dl-colab" required></label>
+            <label>Tipo<select name="tipo"></select></label>
+            <div class="span-2 menu-cards" id="menu-cards" role="group" aria-label="Elige tu torta"></div>
+            <label class="span-2">Torta *<select name="torta" required></select></label>
+            <label>Cantidad<input name="cantidad" type="number" min="1" max="50" value="1"></label>
+            <label>Notas<input name="notas" placeholder="Sin jitomate…"></label>
+          </div>
+          <datalist id="dl-colab"></datalist>
+          <div class="form-actions">
+            <span class="muted" id="tienda-subtotal"></span>
+            <span class="spacer"></span>
+            <button class="btn primary" type="submit">Agregar</button>
+          </div>
+        </form>
+
+        <div class="card">
+          <div class="card-head">
+            <h2><span class="h-ico">🧾</span>Resumen</h2>
+            <button class="btn sm" id="btn-copiar-tienda">📋 Copiar</button>
+          </div>
+          <div class="kpis small" id="tienda-kpis"></div>
+          <div id="tienda-resumen"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2><span class="h-ico">👥</span>Pedidos <span class="muted" id="tienda-count"></span></h2>
+        <div class="table-wrap">
+          <table class="table" id="tabla-tienda">
+            <thead><tr><th>#</th><th>Nombre</th><th>Tipo</th><th>Torta</th><th class="num">Cant.</th><th class="num">Total</th><th>Pagado</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ======================= TANDAS ======================= -->
+    <section id="view-tandas" class="view" hidden>
+      <div class="hero">
+        <div class="hero-art" aria-hidden="true"><span>🍩</span><span>🎂</span><span>🍪</span><span>🍦</span></div>
+        <div class="hero-main">
+          <div class="eyebrow">🎯 Le toca traer la tanda</div>
+          <div id="tanda-turno"></div>
+        </div>
+        <div class="hero-side"><div id="tanda-cola"></div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2><span class="h-ico">🏆</span>Mejores tandas</h2>
+          <div class="podium" id="tanda-top"></div>
+        </div>
+        <div class="card">
+          <h2><span class="h-ico">🥴</span>Para mejorar</h2>
+          <ol class="rank" id="tanda-bottom"></ol>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <form id="form-tanda" class="card" autocomplete="off">
+          <h2><span class="h-ico">🎁</span>Registrar tanda</h2>
+          <div class="fields">
+            <label>¿Quién dio? *<select name="nombre" required></select></label>
+            <label>Fecha<input type="date" name="fecha"></label>
+            <label class="span-2">¿Qué trajo? *<input name="que_dio" required placeholder="Donas, pay, helado…"></label>
+          </div>
+          <div class="form-actions"><span class="spacer"></span><button class="btn primary">Registrar</button></div>
+        </form>
+        <div class="card">
+          <h2><span class="h-ico">⭐</span>Historial y calificaciones</h2>
+          <p class="hint">Califica con estrellas las tandas de los demás (usa el selector «Soy» arriba).</p>
+          <ul class="tanda-list" id="tanda-hist"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2><span class="h-ico">👥</span>Participantes</h2>
+        <div class="table-wrap">
+          <table class="table" id="tabla-tandas">
+            <thead><tr><th>Orden</th><th>Nombre</th><th>Última tanda</th><th class="num">Días</th><th>¿Qué dio?</th><th class="num">Tandas</th><th>Calificación</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= AJUSTES ======================= -->
+    <section id="view-ajustes" class="view" hidden>
+      <form id="form-ajustes" class="card">
+        <div class="card-head">
+          <h2><span class="h-ico">⚙️</span>Ajustes</h2>
+          <span class="muted" id="ajustes-aviso"></span>
+        </div>
+        <div class="fields three">
+          <label>Nombre del equipo<input name="equipo"></label>
+          <label>Hora de cierre de pedidos<input name="horaCierre" type="time"></label>
+          <label>Zona horaria<input name="zonaHoraria" placeholder="America/Merida"></label>
+        </div>
+        <div class="fields three">
+          <label>Colaboradores (uno por línea)<textarea name="colaboradores" rows="10"></textarea></label>
+          <label>Lugares<textarea name="lugares" rows="10"></textarea></label>
+          <label>Participantes de tandas<textarea name="tandaParticipantes" rows="10"></textarea></label>
+          <label>Tamaños de orden<textarea name="tamanos" rows="5"></textarea></label>
+          <label>Formas de pago<textarea name="pagos" rows="5"></textarea></label>
+          <label>Precios tiendita (Tipo = precio)<textarea name="precios" rows="5" placeholder="Interno = 20"></textarea></label>
+          <label>Nombre de la tiendita<input name="tiendaNombre"></label>
+          <label class="span-2">Menú de la tiendita (uno por línea)<textarea name="menu" rows="6"></textarea></label>
+        </div>
+        <div class="form-actions">
+          <span class="muted">Los datos se guardan en CSV dentro de <code>data/</code>. Puedes exportarlos:</span>
+          <a class="btn sm ghost" href="/api/export/pedidos.csv">Pedidos</a>
+          <a class="btn sm ghost" href="/api/export/tiendita.csv">Tiendita</a>
+          <a class="btn sm ghost" href="/api/export/tandas.csv">Tandas</a>
+          <span class="spacer"></span>
+          <button class="btn primary admin-only">Guardar ajustes</button>
+        </div>
+      </form>
+
+      <div class="card">
+        <div class="card-head">
+          <h2><span class="h-ico">🛡️</span>Administración</h2>
+          <span class="muted" id="admin-aviso"></span>
+        </div>
+        <p class="hint" style="margin-top:0">Registro de actividad del servidor (pedidos, cambios, intentos de PIN, errores) y reporte de las pruebas de seguridad.</p>
+        <div class="form-actions admin-only">
+          <button type="button" class="btn" data-descarga="/api/admin/logs">📄 Descargar logs</button>
+          <button type="button" class="btn" data-descarga="/api/admin/pruebas">🛡️ Descargar reporte de pruebas</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Diseñado por Tavo Villanueva · © 2027 ·
+    <span class="version-badge">Versión <span id="app-version">beta 1.0</span></span> ·
+    <button type="button" class="link-btn" id="btn-cambios">Ver cambios</button>
+  </footer>
+
+  <dialog id="dlg-cambios" class="modal" aria-labelledby="dlg-cambios-titulo">
+    <div class="modal-head">
+      <h2 id="dlg-cambios-titulo"><span class="h-ico">📝</span>Registro de cambios</h2>
+      <button type="button" class="icon-btn" id="dlg-cambios-cerrar" title="Cerrar">✕</button>
+    </div>
+    <div class="modal-body md" id="dlg-cambios-body">Cargando…</div>
+  </dialog>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

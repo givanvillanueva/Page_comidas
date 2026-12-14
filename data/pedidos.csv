@@ -1,0 +1,672 @@
+id,fecha,nombre,orden,comida,complemento,pago,lugar,pagado,notas,creado
+62f4d8038869,2025-05-07,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2e90369b1f0c,2025-05-07,GUSTAVO,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+67002180e914,2025-05-07,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2f727d44a6f3,2025-05-07,IVANA,Media orden,Pechuga en rajas poblanas gratinadas,Arroz y frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+21ee338261b6,2025-05-07,HEINZ,Orden Completa,Caldo Tlalpeño,,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+60ed7b91728e,2025-05-07,JULIO,Orden Completa,Caldo Tlalpeño,,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+acfb30a5c41a,2025-05-09,MIGUEL,Media orden,Pechuga parmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e189593c701b,2025-05-09,ANGEL CHAN,Media orden,Pechuga parmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bacbc1095310,2025-05-09,DAVID,Media orden,Pechuga a la plancha,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+df7682d31b3b,2025-05-09,ANDRÉS VENTURA,Media orden,Pechuga Empanizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9fe32bbd695e,2025-05-09,JULIO,Media orden,pechuga Empanizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5d9101c303dd,2025-05-12,GUSTAVO,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f6624fbdf778,2025-05-12,ERIK,Media orden,pechuga a la plancha,Spaguetti Verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+22505f6bd3f5,2025-05-12,ANDRÉS VENTURA,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+db1ead40da05,2025-05-12,JULIO,Media orden,Pechuga italiana,Pan con Ajo y Ensalada,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+007c88812736,2025-05-12,MIGUEL,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+efdcc59330f9,2025-05-12,ALFREDO,Media orden,Pechuga italiana,Pan con Ajo y Ensalada,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+ce4891e07be5,2025-05-12,IVANA,Orden Completa,Pechuga italiana,Arroz y arroz,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+d8313cf90aa1,2025-05-12,NAOMI,Media orden,Pechuga italiana,pan con ajo y frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+92c7597e63f6,2025-05-12,DAVID,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6ebe9cec9e30,2025-05-12,ROLANDO,Media orden,pechuga parmesana,Spaguetti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+52ef54dd7378,2025-05-14,HEINZ,Orden Completa,Puchero de pechuga de pollo,sin complemento,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+22dcab99fa13,2025-05-14,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e09702a290ad,2025-05-14,GUSTAVO,Media orden,Pechuga a la plancha,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6e15dec060e1,2025-05-14,ERIK,Media orden,Pechuga a la plancha,Spaguetti verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+efc8ba7d762c,2025-05-14,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a0548e27a3a5,2025-05-14,JULIO,Media orden,pechuga en crema de espinacas,Pasta,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+ed8787857a44,2025-05-14,ALFREDO,Orden Completa,Pechuga en crema de espinacas,Arroz y frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+d4b078b27675,2025-05-14,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8123c81fd396,2025-05-14,LIZETH,,Arroz extra,,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a8a72f5c93f3,2025-05-20,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2bb86098d9bb,2025-05-20,ANDRÉS VENTURA,Media orden,Pechuga a la planca,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0a820f6d607e,2025-05-20,ERIK,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c092cda33e79,2025-05-20,JULIO,Media orden,Milanesa de pechuga a la plancha,Pasta,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+2deaac7b517d,2025-05-20,MIGUEL,Media orden,Pechuga cremosa a la Toscana,Pasta,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+dbdbb2444647,2025-05-21,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5f99ad9908ec,2025-05-21,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bb2c2ae09ad2,2025-05-21,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b5649aef8e11,2025-05-21,JULIO,Media orden,Milanesa de pechuga a la plancha,Puré de papa,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+512f0c527642,2025-05-21,OBDULIO,Orden Completa,Ensalada César,,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+4d10af0bd51c,2025-05-22,JULIO,Media orden,Pechuga a las finas hierbas,Pan con ajo y arroz,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+4e3ec26d143f,2025-05-22,IVANA,Orden Completa,Pechuga a las finas hierbas,Arroz y arroz,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+587f484dc049,2025-05-22,ALFREDO,Media orden,"Spaghetti con espinaca, brócoli, champiñones, pechuga a la plancha y queso parmesano",Pan con ajo,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+c9ae1932d169,2025-05-22,ANDRÉS VENTURA,Media orden,"Spaghetti con espinaca, brócoli, champiñones, pechuga a la plancha y queso parmesano",Pan con ajo,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+98a4b909fbcd,2025-05-22,DAVID,Media orden,Pechuga a las finas hierbas,Pan con ajo,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+f412e9f26016,2025-05-26,FERNANDA,Media orden,CHAYOTES CAPEADOS,VERDURAS Y ENSALADA DE BETABEL,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+5f8776b1a9ac,2025-05-26,FATIMA,Media orden,PECHUGA PARMESANA,VERDURAS Y ENSALADA DE BETABEL,Efectivo,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+32ae5620ae0d,2025-05-26,MIGUEL,Orden Completa,PECHUGA PARMESANA,ARROZ Y FRIJOL REFRITO,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+c9ec93d37fce,2025-05-26,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+595281768a7c,2025-05-26,IVANA,Orden Completa,Pechuga empanizada,Arroz y frijol,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+c39c68671dc5,2025-05-26,ERIK,Media orden,Pechuga a la plancha,Spaguetti Verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+2279d00d6363,2025-05-26,ANGEL CHAN,Media orden,PECHUGA PARMESANA,Arroz y frijol refrito,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+d8b7dc90c2c5,2025-05-26,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1097b660ecdd,2025-05-26,LIZETH,Orden Completa,ALBONDIGAS ENCHIPOTLADAS,ESPAGUETI Y ENSALADA DE LECHUGA,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+4b7346369749,2025-05-26,JULIO,Media orden,ALBONDIGAS ENCHIPOTLADAS,Arroz y frijol refrito,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+84e062a34a07,2025-05-26,ALFREDO,Media orden,ALBONDIGAS ENCHIPOTLADAS,FRIJOL COLADO Y ARROZ,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+bbf54a130760,2025-05-27,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+faf9e2f08822,2025-05-27,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2321335459fb,2025-05-27,ANGEL CHAN,Media orden,Pechuga Parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b94117a08865,2025-05-27,OBDULIO,Media orden,Pechuga Parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+62ae8b5bd478,2025-05-27,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+06e56241a353,2025-06-03,ERIK,Media orden,Pechuga Parmesana,Spaguetti,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+9a782a776ed5,2025-06-03,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+15fdbb3980e1,2025-06-03,MIGUEL,Media orden,Pechuga Parmesana,Frijol colado y arroz,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+f3f6ddccc4bd,2025-06-03,JULIO,Media orden,Rollo de carne asada con verduras,Frijol refrito y arroz,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+d389345b4b05,2025-06-03,OBDULIO,Media orden,Pechuga Parmesana,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+fb7be8a6f76c,2025-06-05,GUSTAVO,Media orden,PECHUGA A LA PLANCHA,Arroz y frijol colado,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+490a71ca3b71,2025-06-05,FATIMA,Media orden,PECHUGA EN CREMA DE ESPINACA,Ensalada de betabel y Frijol refrito,Efectivo,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+0991bbced21a,2025-06-05,FERNANDA,Media orden,FAJITAS DE POLLO,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+406e0d533007,2025-06-05,ALFREDO,Orden Completa,PECHUGA EN CREMA DE ESPINACA,FRIJOL REFRITO Y ARROZ,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+6c0638e5dab4,2025-06-05,IVANA,Media orden,PECHUGA EN CREMA DE ESPINACA,Arroz y puré de papa,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+41e0103f0b0c,2025-06-05,OBDULIO,Media orden,PECHUGA MOTULEÑA,Ensalada dulce y puré de papa,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+8e886d50e8c1,2025-06-05,MIGUEL,Media orden,PECHUGA MOTULEÑA,FRIJOL REFRITO Y ARROZ,Transferencia,COCINA CAMPESTRE,si,,2026-12-14T10:17:24
+a687babe4fe9,2025-06-05,ANDRÉS VENTURA,Media orden,Pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b65c287d8faa,2025-06-10,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c8c3807271fb,2025-06-10,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5e71aef446fb,2025-06-10,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+713bccc208c8,2025-06-10,ERIK,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0a7b42a30a17,2025-06-10,GUSTAVO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9bbf65decb1c,2025-06-12,GUSTAVO,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c108e95bb06a,2025-06-12,ANGEL CHAN,Media orden,Pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9edb7dc790c8,2025-06-12,ERIK,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bc6255bc6467,2025-06-12,OBDULIO,Media orden,Pechuga a la plancha,Spaguetti,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+9462d5ec86e0,2025-06-12,ROLANDO,Media orden,Pechuga Parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5ac4987feef9,2025-06-13,OBDULIO,Media orden,Parmesanas con Philadelphia,Arroz y frijol,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+3bfaa60623c1,2025-06-14,MIGUEL,Media orden,Pechuga a la parmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+60f1d412bd36,2025-06-15,ANDRÉS VENTURA,Media orden,Pechuga empenizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6249e70407fa,2025-06-16,ANGEL CHAN,Media orden,Pechuga a la parmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0bd447f4a987,2025-06-17,ERIK,Media orden,Pechuga parmesana,Spaguetti,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+a12833d65987,2025-06-18,DAVID,Media orden,Parmesanas con Philadelphia,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+88d37c181457,2025-06-23,OBDULIO,Media orden,Pechuga a la plancha,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+318ed5946ede,2025-06-23,FATIMA,Media orden,Pechuga a la plancha,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+49fbc9288be8,2025-06-23,GUSTAVO,Media orden,Pechuga a la plancha,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9d94ddcd43aa,2025-06-23,MIGUEL,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b73193729908,2025-06-23,ROLANDO,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+94f6c37961dd,2025-06-23,ERIK,Media orden,Pechuga a la plancha,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+54821383c319,2025-06-23,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ba9424aff702,2025-06-23,JULIO,Media orden,Pechuga a la plancha,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+fb6198e76ea3,2025-06-23,ALFREDO,Media orden,Pechuga a la plancha,Espagueti verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+e8fa100dc543,2025-06-23,DAVID,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3b97d4be0035,2025-06-24,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+395c257969cc,2025-06-24,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a57f0ecc566c,2025-06-24,ERIK,Media orden,Pechuga Parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+155fb892867f,2025-06-24,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+238606a4159c,2025-06-24,NAOMI,Media orden,pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+14df7bf3842f,2025-06-30,ERIK,Media orden,Pechuga Parmesana,Spaguetti,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+b3ea81e2e430,2025-06-30,GUSTAVO,Media orden,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ac9ae0ead49f,2025-06-30,ANGEL CHAN,Media orden,Pechuga empanizada,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+718e742d9feb,2025-06-30,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+19d3a9f06f11,2025-06-30,NAOMI,Orden Completa,picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+68e3930d5b8a,2025-06-30,JULIO,Media orden,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+46e46d2bac25,2025-06-30,ALFREDO,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b709415b9fea,2025-06-30,ARLETTE,Media orden,Pechuga Parmesana,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+94748171b06c,2025-06-30,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ae326d04023b,2025-06-30,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+41a0532ee326,2025-07-22,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b5bdfeeefc0d,2025-07-22,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+be3a6bfe006a,2025-07-22,GUSTAVO,Media orden,Pechuga empanizada,spaguetti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+43d3d6ef3952,2025-07-22,JULIO,Media orden,Pechuga empanizada,spaguetti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4525739a7c1c,2025-07-22,GUSTAVO,Media orden,Pechuga Empanizada,Espaguetti rojo,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+81785a02f134,2025-07-22,ANDRÉS VENTURA,Media orden,Pechuga plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+500f4af4fdea,2025-07-22,ANGEL CHAN,Media orden,Pechuga Empanizada,Espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+160885502fff,2025-07-22,DAVID,Media orden,Pechuga plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2ebac33c9e44,2025-07-22,OBDULIO,Media orden,Pechuga Empanizada,Espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1c63474a7b08,2025-07-22,ARLETTE,Media orden,Pechuga Empanizada,Espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b43d692fbea7,2025-07-24,GUSTAVO,Media orden,picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+fa589afdf147,2025-07-24,JULIO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+524257e536c5,2025-07-24,ERIK,Media orden,Pechuga Parmesanas,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0073725ee1cc,2025-07-24,ANGEL CHAN,Orden Completa,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6e1a6cbe2565,2025-07-24,DAVID,Media orden,Picadillo a la jardinera,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6bba43d6e068,2025-07-24,OBDULIO,Media orden,Pechuga a la plancha,Espagueti con champiñones,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+f22ba759f836,2025-08-04,GUSTAVO,Media orden,Pechiga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+fa4ca8dd4ee5,2025-08-04,ERIK,Media orden,Pechuga parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2f7e30527918,2025-08-04,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+dd3e3ca6b6b1,2025-08-04,ANGEL CHAN,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5d31d2b4391a,2025-08-04,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b5cb5d3c64bb,2025-08-04,OBDULIO,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c6cd4454e284,2025-08-04,JULIO,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a877b8cf8fb2,2025-08-04,ALFREDO,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+04370bb27d8c,2025-08-04,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5a4fe8ba76f3,2025-08-04,ARLETTE,Media orden,pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+517ca88e0e8c,2025-08-11,ARLETTE,Media orden,pechuga parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+52ddcbae2cf8,2025-08-11,OBDULIO,Media orden,pechuga parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4ae4d72daa14,2025-08-11,DAVID,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b8d34695e108,2025-08-11,ANGEL CHAN,Media orden,pechuga parmesana,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+59b8c60a46d8,2025-08-11,ERIK,Media orden,pechuga parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1afb92b9ce93,2025-08-12,OBDULIO,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bb33d52aa73e,2025-08-12,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0d5e826e6bbf,2025-08-21,ARLETTE,Media orden,albondigas con fideos,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+be00214c06e8,2025-08-21,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+11578d1dcc75,2025-08-21,ANGEL CHAN,Media orden,Pechuga Parmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b4713ba3a32d,2025-08-21,MIGUEL,Media orden,Pechuga a la plancha,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9b411f22d2ef,2025-09-05,GUSTAVO,Media orden,PECHIGA EMPANIZADA,SPAGUETTI VERDE,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+5af6ded15a9a,2025-09-05,DAVID,Media orden,PECHUGA A LA PLANCHA,ARROZ Y FRIJOL,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+57a26314f08d,2025-09-09,GUSTAVO,Media orden,pechuga empanizada,spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+603269f88538,2025-09-09,DAVID,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+77306dfc0f3f,2025-09-09,ANGEL CHAN,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+87ed4fbb550d,2025-09-10,JULIO,Media orden,But negro,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+04e7647158cb,2025-09-10,ERIK,Media orden,But negro,espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+704ead97d46a,2025-09-10,FATIMA,Media orden,Pechuga Empanizada,Espagueti rojo,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+d0c6f2061f60,2025-09-10,ALFREDO,Media orden,But negro,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8d9ed58b9398,2025-09-10,ANGEL CHAN,Media orden,Pechuga Empanizada,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+784b271497ce,2025-09-10,MIGUEL,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f74f86d63463,2025-09-10,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+23bde1a851a1,2025-09-11,GUSTAVO,Media orden,picadillo a la jardinera,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5478c5c78a44,2025-09-11,ANGEL CHAN,Orden Completa,Pechuga parmesana,espaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b2e5d9eb7ebd,2025-09-11,MIGUEL,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+47cc44eccf00,2025-09-11,FATIMA,Media orden,pechuga a la plancha,espaguetti alfredo,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+6729b4fd7a4b,2025-09-11,NAOMI,Media orden,picadillo a la jardinera,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2e83788c14dd,2025-09-11,DAVID,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ac07af364075,2025-09-11,OBDULIO,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+08c6a6a8d26d,2025-09-17,FATIMA,Media orden,Pechuga en crema de elote con brócoli,"pasta, ensalada",Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+b668d6474a85,2025-09-17,ARLETTE,Media orden,Pechuga en crema de elote con brócoli,pasta y ensalad,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+e5eb346ee9ef,2025-09-17,DAVID,Media orden,Pechuga en crema de elote con brócoli,Arroz y Frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+829c1a8558e7,2025-09-17,ANGEL CHAN,Media orden,Pescado cajún,Arroz y Frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+e0ce3deb2b94,2025-09-17,FERNANDA,Media orden,Milanesa de pechuga de pollo empanizada,Arroz y Frijol,Transferencia,LA BUENA VIDA,si,,2026-12-14T10:17:24
+f9ed1c1ec431,2025-09-18,GUSTAVO,Media orden,pechiga empanizada,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+52c0eadabb5a,2025-09-18,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6db67815b00e,2025-09-18,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+372f2d5efe19,2025-09-18,ARLETTE,Media orden,pechuga empanizada,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ba3f23c5235b,2025-09-18,ANGEL CHAN,Media orden,Pechuga empanizada,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bf2c9bf43fc7,2025-09-18,JULIO,Media orden,Pechuga empanizada,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+55da6a08dc17,2025-09-18,FATIMA,Orden Completa,Pechuga a la plancha,Espagueti alfredo,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+373c5131b486,2025-09-18,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+75b3ede4692f,2025-09-18,OBDULIO,Media orden,Pechuga a la plancha,Espagueti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+feb8248b281f,2025-09-18,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4c74373aa037,2025-09-23,GUSTAVO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+61d6098b2c14,2025-09-23,DAVID,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+08acf846aa6c,2025-09-23,ANGEL CHAN,Media orden,pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1ce4749ed6f6,2025-09-23,MIGUEL,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+66d2da06e194,2025-09-23,JULIO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+584edd2bb8f1,2025-09-23,ERIK,Media orden,Pechuga parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9653495b108d,2025-09-23,ALFREDO,Media orden,pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+64da94b1611e,2025-09-25,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+627e66cf9c90,2025-09-25,ARLETTE,Orden Completa,PECHUGA EMPANIZADA,spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+62e6926c139a,2025-10-01,GUSTAVO,Orden Completa,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f0678814d9f6,2025-10-01,ROLANDO,Media orden,Parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+64a14fb72719,2025-10-01,ANGEL CHAN,Media orden,Parmesana,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+04585905d509,2025-10-01,ALFREDO,Media orden,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5df69511d190,2025-10-01,JULIO,Media orden,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d8f6cf35406d,2025-10-01,ERIK,Media orden,Parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7408e45507a3,2025-10-01,MIGUEL,Media orden,Parmesana,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+da670470f785,2025-10-01,DAVID,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e9e93d9a68db,2025-10-06,DAVID,Media orden,Chuletas ahumadas,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+391f9d34de6d,2025-10-06,GUSTAVO,Media orden,Pechuga empanizada,spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f582c3e7da1a,2025-10-06,ANDRÉS VENTURA,Media orden,Pechuga empanizada,spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a4fe9dcc51ec,2025-10-06,MIGUEL,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8f4708224828,2025-10-06,ANGEL CHAN,Media orden,Chuleta ahumada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2123b1f665b5,2025-10-10,GUSTAVO,Media orden,pechuga empanizada,spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+01f434a7749d,2025-10-10,DAVID,Media orden,Pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+cc594d1c995c,2025-10-10,ANGEL CHAN,Media orden,Pechuga Parmesana,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e1fa112c5337,2025-10-10,OBDULIO,Media orden,Pechuga Parmesana,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3191cacf9490,2025-10-10,ERIK,Media orden,Pechuga a la plancha,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1dad9753f0c3,2025-10-10,ARLETTE,Media orden,Parmesana,Espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+99085be9d4fb,2025-10-10,DAVID,Media orden,Parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f5150c6606d3,2025-10-10,MIGUEL,Media orden,Parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+02ddb97c310e,2025-10-10,ANGEL CHAN,Media orden,Parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+cdcaa09ecaf5,2025-10-15,MIGUEL,Media orden,pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+44d666e923e6,2025-10-15,GUSTAVO,Orden Completa,Picadillo ala jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+265e21cb38ca,2025-10-15,IVANA,Orden Completa,Picadillo ala jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d9095ac24f98,2025-10-15,ERIK,Media orden,pechuga a la plancha,espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8a64485a5c1d,2025-10-15,JULIO,Media orden,Picadillo ala jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+646dfab2c734,2025-10-15,ALFREDO,Media orden,picadillo ala jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+10bb197909de,2025-10-15,NAOMI,Media orden,pechuga empanizada,espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6b688a27cc04,2025-10-15,IVANA,Orden Completa,Pechuga empaniza,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c539eb8214fd,2025-10-15,ANDRÉS VENTURA,Media orden,Pechuga plancha,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2e63b774c4fe,2025-10-21,GUSTAVO,Media orden,pechuga empanizada,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7fdb109b3dca,2025-10-21,MIGUEL,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d1434cd8718e,2025-10-21,DAVID,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+125ad49275fa,2025-10-21,OBDULIO,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2377de0d05fa,2025-10-23,GUSTAVO,Media orden,pechuga empanizada,espaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+65679db23837,2025-10-23,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8a1e190795ed,2025-10-23,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3ffdbe2c24af,2025-10-23,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+75d75c7441c3,2025-10-29,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5ed7e6a8c01c,2025-10-29,JULIO,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a76daaf4e5e9,2025-10-29,OBDULIO,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3f67d27292bd,2025-11-04,GUSTAVO,Orden Completa,pechuga empanizada,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+feb372cb3aff,2025-11-04,ITZEL,Media orden,Pechuga a la plancha,Sopa fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+aaf8c2d72141,2025-11-18,ANDRÉS VENTURA,Media orden,Pechuga parmesana,Sopa Fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f501929a8c83,2025-11-18,ANGEL CHAN,Media orden,Pechuga empanizada,Sopa Fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bcfd342eb91e,2025-11-18,GUSTAVO,Orden Completa,Pechuga empanizada,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f66bf54f066c,2025-11-18,MIGUEL,Media orden,Pechuga parmesana,Sopa Fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+95533fb9ca98,2025-11-18,JULIO,Media orden,Pechuga empanizada,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9af7711b392d,2025-11-18,ERIK,Media orden,Pechuga parmesana,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+49ba6137cc58,2025-11-18,ALFREDO,Orden Completa,Pechuga parmesana,frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7645c9b1f378,2025-11-18,OBDULIO,Media orden,Pechuga parmesana,frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+70b78b1b010c,2025-11-19,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4e6f2b092391,2025-11-19,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e4707ea67fba,2025-11-19,MIGUEL,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d1f9e5891b0c,2025-11-19,FATIMA,Orden Completa,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bb733a2d18b5,2025-11-25,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+28e9e13c1bb4,2025-11-25,ANGEL CHAN,Media orden,Pechuga empanizada,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7fc9d3cb43f4,2025-11-25,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e7febda336b9,2025-11-25,JULIO,Media orden,Pechuga empanizada,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+883ccac14524,2025-11-25,ERIK,Media orden,Pechuga Parmesana,Espagueti verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+35e8297e9618,2025-11-25,GUSTAVO,Media orden,pechuga empanizada,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8e591e5a3186,2025-11-25,OBDULIO,Media orden,pechuga empanizada,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9a5b2ceb3800,2025-11-27,FATIMA,Orden Completa,Pechuga Empanizada,Espagueti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+453a3414dc7c,2025-11-27,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+27b785df8992,2025-11-27,ANGEL CHAN,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+79253c6fbe78,2025-11-27,MIGUEL,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1287418f8ecc,2025-11-27,JULIO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+54aa75eb8c7f,2025-11-27,ALFREDO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d14be66f0235,2025-11-27,ERIK,Media orden,Pechuga Empanizada,Espagueti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6172e24db123,2025-11-27,OBDULIO,Media orden,Pechuga Empanizada,Espagueti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d00b4b716033,2025-11-27,IVANA,Orden Completa,Pechuga Empanizada,Espagueti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d98c0e82f0c5,2025-12-01,ARLETTE,Media orden,pechuga empanizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f1ea6e67273d,2025-12-01,MIGUEL,Media orden,Pechuga a la plancha,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6467c3451cff,2025-12-01,NAOMI,Media orden,pechuga empanizada,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d6b8665a8cb3,2025-12-01,GUSTAVO,Orden Completa,pechuga empanizada,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+99c20272e0c1,2025-12-01,ANDRÉS VENTURA,Media orden,Pechuga parmesano,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9c823415d63f,2025-12-01,DAVID,Media orden,Pechuga a la plancha,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7e3c3131d23b,2025-12-01,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+03bc46b215f2,2025-12-01,GUSTAVO,Media orden,pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+43ede470c294,2025-12-01,ANGEL CHAN,Media orden,Pechuga Parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2f819b640cb1,2025-12-02,ARLETTE,Orden Completa,pechuga empanizada,espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ac90600b8454,2025-12-02,GALILEO,Media orden,Pechuga parmesana,Arroz y frijol,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+bf3a32cd0116,2025-12-02,JULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+391312926f70,2025-12-02,ALFREDO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+35e964006030,2025-12-02,ERIK,Media orden,Pechuga parmesana,espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4765d6bd53c2,2025-12-12,GUSTAVO,Media orden,picado a la jardinera,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2009fc5b2448,2025-12-12,DAVID,Media orden,Picadillo a la jardinera,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5f8a7595a4df,2025-12-12,GALILEO,Media orden,Pechuga empanizada,Espagueti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e17bcc2c0bdf,2025-12-12,ROBERTO,Media orden,Pechuga empanizada,Espagueti Alfredo,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+1176075dfc42,2025-12-12,ANGEL CHAN,Media orden,Pechuga empanizada,Espagueti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+645af2c7eeed,2025-12-30,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Spaguetti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+dee67f595c7c,2025-12-30,ROBERTO,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0c37fdbb4e07,2025-12-30,GALILEO,Media orden,Pechuga empanizada,Spaguetti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2a6136760400,2025-12-30,MIGUEL,Media orden,Pechuga parmesana,Spaguetti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+40a81764599c,2025-12-30,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5ef0bbd027a6,2026-01-04,OBDULIO,Media orden,Pechuga parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0e5fc46f5995,2026-01-04,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+66b2b2c1b652,2026-01-04,ANGEL CHAN,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d4207e53501a,2026-01-04,GALILEO,Media orden,Pechuga Empanizada,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e90eb45979f7,2026-01-04,ANDRÉS VENTURA,Media orden,Pechuga Empanizada,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9569813fbc1b,2026-01-06,ALE GRIN,Media orden,Pechuga empanizada,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+de4ca8cd9ce2,2026-01-06,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8017b341c740,2026-01-06,GALILEO,Media orden,fajitas de pollo,Spaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+535093113342,2026-01-06,GUSTAVO,Media orden,fajitas de pollo,Spaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+57af7bc168f3,2026-01-08,GUSTAVO,Orden Completa,Pechuga empanizada,Spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d8cb6f80f230,2026-01-08,ALE GRIN,Media orden,Pechuga parmesana,Spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7be7b051a594,2026-01-08,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+12d9bc3e0f74,2026-01-08,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5bbfdfd67d19,2026-01-08,JULIO,Media orden,Pechuga empanizada,Spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+df30ad33b87f,2026-01-08,ALFREDO,Media orden,Pechuga empanizada,Spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d2d3ca60dec5,2026-01-08,ERIK,Media orden,Pechuga parmesana,Spaguetti alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1f32edbe061d,2026-01-09,ROBERTO,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+52a00450f8c5,2026-01-09,GALILEO,Media orden,Pechuga empanizada,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d9f670c14693,2026-01-09,ANDRÉS VENTURA,Media orden,Pechuga parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d1ed69f1bd2c,2026-01-09,ANGEL CHAN,Media orden,Pechuga empanizada,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+43d4da123f9a,2026-01-09,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e90f1fd185ba,2026-01-09,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7139397412d2,2026-01-16,GALILEO,Orden Completa,Pechuga Empanizada,Espagueti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8d42b214e226,2026-01-16,GUSTAVO,Orden Completa,pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3f14ccae1a34,2026-01-16,ANGEL CHAN,Orden Completa,Kibis con Carne molida,Espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5b4692d5785e,2026-01-16,DAVID,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+15237306184b,2026-01-16,NAOMI,,-,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5611468d55eb,2026-01-16,ERIK,Media orden,Pechuga Parmesana,Espagueti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7679b8840a2f,2026-01-16,ALFREDO,Media orden,Kibis con Carne molida,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+fd1d92aca81e,2026-01-16,JULIO,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+aa691e94bff3,2026-01-16,MIGUEL,Media orden,Pechuga Parmesana,Espagueti Rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2b8110d638e7,2026-01-21,ALE GRIN,Media orden,Pechuga a la plancha,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+593307729428,2026-01-21,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+28bd43b15d02,2026-01-21,MIGUEL,Media orden,Paarmesana,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c0bb751d9a58,2026-01-23,ALE GRIN,Media orden,pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+024b35875c21,2026-01-23,ARLETTE,Orden Completa,Tortitas de papa,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4f206be7afdc,2026-01-23,MIGUEL,Media orden,pechuga parmesana,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bf28e726781f,2026-01-23,GALILEO,Media orden,Tortitas de papa,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0de5bfbd971b,2026-01-23,ANGEL CHAN,Media orden,Tortitas de papa,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+868028bb7779,2026-01-23,DAVID,Media orden,pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+156be397573b,2026-01-28,GALILEO,Media orden,Pollo al horno con brócoli,Espagueti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+53553824cd0b,2026-01-28,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4a6ed916c1a6,2026-01-28,MIGUEL,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a9ff2532f045,2026-01-28,ANGEL CHAN,Media orden,Pollo al horno con brócoli,Sopa Fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1484a65ac9c1,2026-01-28,ALE GRIN,Media orden,Pollo al horno con brócoli,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+711b162fdae1,2026-01-28,ARLETTE,Orden Completa,Pechuga a la plancha,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9d671d2f8a45,2026-01-28,OBDULIO,Orden Completa,Pechuga a la plancha,espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4441f97318e9,2026-01-29,GALILEO,Media orden,Pechuga empanizada,Espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f8d137850027,2026-01-29,MIGUEL,Media orden,Parmesana,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b76de1305175,2026-01-29,ALE GRIN,Media orden,Parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b0b1bcb485d0,2026-01-29,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+07d44028165a,2026-01-30,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+863b03b3c74e,2026-01-30,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6ac31f57f3e7,2026-01-30,ERIK,Media orden,Pechuga parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+18eccebe125a,2026-01-30,JULIO,Media orden,Picadillo a la jardinera,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9c822398a76b,2026-01-30,ALFREDO,Media orden,Pechuga empanizada,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c8656015f9a7,2026-01-30,GALILEO,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+efa2fb0f7f26,2026-02-06,GALILEO,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+090ae9e3a1d0,2026-02-06,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+819b5ae194eb,2026-02-06,MIGUEL,Media orden,Parmesana,Espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a9c3cf0f16c4,2026-02-06,ANDRÉS VENTURA,Media orden,Parmesana,Espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+39a02b5c653e,2026-02-06,ROBERTO,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+03fd9c0e2439,2026-02-06,ANGEL CHAN,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c1eca0df7515,2026-02-06,ALE GRIN,Media orden,Pechuga a la plancha,Espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+22d313fbac47,2026-02-06,NAOMI,Media orden,Pechuga empanizada,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f8250d588364,2026-02-09,ANDRÉS VENTURA,Media orden,Pechuga parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ee15e63631be,2026-02-09,MIGUEL,Media orden,Pechuga parmesana,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f8d5907b0b87,2026-02-09,ROBERTO,Media orden,pechuga empanizada,Spaghetti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+aae6a823b272,2026-02-13,ROBERTO,Media orden,Pechuga a la plancha,Sopa fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+5512e7c8a2bf,2026-02-13,ANDRÉS VENTURA,Media orden,Pechuga parmesana,Sopa fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4a58a66751ea,2026-02-13,ALE GRIN,Media orden,Pechuga parmesana,spaguetti verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+a308c91ba97b,2026-02-13,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+24d959e1a97a,2026-02-13,ANA NOVELO,Media orden,Pechuga a la plancha,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e095d41f7ba0,2026-02-13,ARLETTE,Orden Completa,Pechuga empanizada,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0ef53b8a8976,2026-02-13,ITZEL,Media orden,pechuga empanizada,spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+764950f40ed3,2026-02-13,MIGUEL,Media orden,Pechuga parmesana,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+28db52bdd3d3,2026-02-20,OBDULIO,Media orden,Pechuga a la plancha,Frijol y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+83481fcb4839,2026-03-23,ALE GRIN,Media orden,parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+be802aae24a3,2026-03-23,ANGEL CHAN,Media orden,Pechuga a la plancha,Sopa Fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+76e7d3ee34bd,2026-03-23,MIGUEL,Media orden,Pechuga a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7eaa7e5fdb24,2026-03-23,OBDULIO,Media orden,Pechuga parmesana,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bbf661f9b7b1,2026-03-23,GALILEO,Media orden,Pechuga empanizada,Espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+89888fec5caa,2026-03-23,DAVID,Media orden,Pechuga a la plancha,espaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c58ec8e36a79,2026-04-06,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+3ba4d13ecc07,2026-04-06,ROBERTO,Media orden,Pechuga a la plancha,Spaghetti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+76869c71bde9,2026-04-06,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Spaghetti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2f927e496b34,2026-04-06,GUSTAVO,Media orden,pechuga empanizada,Spaghetti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d710627fb1b7,2026-04-24,OBDULIO,Media orden,Pechuga empanizada,Pasta chipotle,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1d1beaa7ba98,2026-04-24,DAVID,Media orden,Pechuga a la plancha,Arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ce226fd5a276,2026-04-24,ALE GRIN,Media orden,fetuchinni bolognesa,nada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+081b12ce3435,2026-04-24,ANGEL CHAN,Media orden,Pechuga empanizada,Espagueti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4d4758bbfa0e,2026-04-24,MIGUEL,,Pechuga empanizada,Pasta chipotle,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c9e8006f644c,2026-04-24,ANA NOVELO,,Fetuchinni alfredo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+bd6361a5c897,2026-04-24,ITZEL,Orden Completa,Pechuga empanizada,Puré de papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cbf812f17765,2026-04-24,JULIO,,Pechuga empanizada,Pasta chipotle,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ca939fea7c92,2026-04-24,ERIK,,Pechuga empanizada,Pasta chipotle,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b52d2d739260,2026-04-24,ALFREDO,,Pechuga empanizada,Pasta chipotle,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+860016fd5eab,2026-04-29,GUSTAVO,Orden Completa,Poc chuc,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6665479d6e97,2026-04-29,MIGUEL,Orden Completa,Poc chuc,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+f2b4ddfaa0d2,2026-04-29,JULIO,Orden Completa,Pechuga empanizada,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+68a215ad5016,2026-04-29,OBDULIO,Orden Completa,Poc chuc,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1b590fc7b8f2,2026-04-29,DAVID,Media orden,Poc chuc,Pure de papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+eb723d952b17,2026-04-29,ERIK,Media orden,Pechuga parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1471edb6922c,2026-04-29,GALILEO,Orden Plus,Pechuga empanizada,,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+039c42e544a1,2026-04-30,ITZEL,Orden Completa,Calabaza frita con puerco,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+24742cca4f08,2026-04-30,OBDULIO,Orden Completa,Picadillo a la jardinera,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f695b00cf136,2026-04-30,ANGEL CHAN,Media orden,Calabaza frita con puerco,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6c418403b795,2026-05-02,SARALICIA,Orden Plus,Pechuga a la plancha,Ninguno,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+505f1e3bd828,2026-05-02,ALE GRIN,Media orden,alambre,verduras al vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+dd067b82f88a,2026-05-02,MIGUEL,Media orden,Alambre,verduras al vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ae26a9a51555,2026-05-02,ROBERTO,Media orden,Pechuga empanizada,arroz y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ebfcd4427b89,2026-05-02,JULIO,Media orden,Pechuga empanizada,verduras al vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b770a24d2f88,2026-05-02,DAVID,Media orden,Alambre,verduras al vapor y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d47eacea1b2f,2026-05-04,JULIO,Orden Completa,Fajitas de pollo con chipotle,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+0bb294aee8ea,2026-05-04,ERIK,Media orden,Parmesanas,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e1d1aab5b08c,2026-05-04,ARLETTE,Orden Completa,Fajitas de pollo con chipotle,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ed8aef35d182,2026-05-04,ANGEL CHAN,Media orden,Parmesanas,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f5e878d08cf3,2026-05-04,OBDULIO,Media orden,Fajitas de pollo con chipotle,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7177fbca5978,2026-05-04,GUSTAVO,Orden Completa,Fajitas de pollo con chipotle,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ffd84077fe53,2026-05-04,MIGUEL,Media orden,Fajitas de pollo con chipotle,Spaguetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+8905201e2b8b,2026-05-04,ANDRÉS VENTURA,Media orden,Fajitas de pollo con chipotle,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+2d1b798d4fdd,2026-05-11,ANDRÉS VENTURA,Media orden,Pechuga parmesana,"verduras al vapor y pure (si no hay, arroz)",Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+74395f934e7e,2026-05-11,MIGUEL,Media orden,Pechuga parmesana,"verduras al vapor y pure (si no hay, arroz)",Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c54dd3fab134,2026-05-11,OBDULIO,Promoción,Chilaquiles verdes,Frijoles refritos y Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+829e20de2205,2026-05-11,DAVID,Media orden,Pechuga a la plancha,Frijoles refritos y Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c82a28f3c02c,2026-05-11,ERIK,Promoción,Chilaquiles verdes,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5fb9217b6aaf,2026-05-11,JULIO,Promoción,Chilaquiles verdes,pure,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4592749dbf4b,2026-05-11,ANGEL CHAN,Promoción,Chilaquiles verdes,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+abfad57b3734,2026-05-11,ANA NOVELO,Promoción,Chilaquiles verdes,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e6c6da895335,2026-05-12,DAVID,Media orden,Pechuga a la plancha,Arroz y Pure de Papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9ca5df73c937,2026-05-12,MIGUEL,Media orden,Parmesanas,Verduras a vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+256fab8e7db0,2026-05-12,GUSTAVO,Media orden,Parmesana,Verduras a vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e2163c631fc5,2026-05-12,ANGEL CHAN,Media orden,Parmesana,Verduras a vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4ab8ed3a9148,2026-05-12,OBDULIO,Media orden,Parmesana,Verduras a vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d461da132b3b,2026-05-12,SAMI,Media orden,Parmesana,Verduras a vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+143207b633e3,2026-05-12,OBDULIO,Media orden,Pechuga con crema de espinaca,Verduras al vamos + arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cf6f0fed4c8d,2026-05-12,GUSTAVO,Media orden,Pechuga con crema de espinaca,Verduras al vapor + arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+04ddced3895b,2026-05-12,ALE GRIN,Media orden,Pechuga con crema de espinaca,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5da4134260cd,2026-05-12,DAVID,Media orden,Pechuga con crema de espinaca,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+22850f4f5856,2026-05-12,MIGUEL,Media orden,Pechuga con crema de espinaca,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+045b922fdacb,2026-05-12,GALILEO,Media orden,Pechuga con crema de espinaca,Frijol refritos + arroz,Efectivo,GRUPO LAPA,si,,2026-12-14T10:17:24
+89ec00d27b4b,2026-05-12,SAMI,Media orden,Pechuga Empanizada,Ensalada + arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+befe62eebef4,2026-05-12,ERIK,Media orden,Pechuga con crema de espinaca,Verduras al vapor + arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+f14e00a9f699,2026-05-12,ANGEL CHAN,Media orden,Pechuga con crema de espinaca,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9669858016cc,2026-05-13,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Sopa Fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+30d4fd34998f,2026-05-13,OBDULIO,Media orden,Puerco con papas en salsa verde,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+30a271b43993,2026-05-13,ROBERTO,Media orden,Pechuga empanizada,spaghetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+25e85b2c6db8,2026-05-13,ANA NOVELO,Orden Completa,Ensalada Cesar,con el aderezo aparte,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+25fff5d8c1db,2026-05-13,MIGUEL,Media orden,pechuga empanizada,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+06e3dac34467,2026-05-13,ARLETTE,Media orden,chilaquiles verde,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+2e31a3c81e92,2026-05-13,NAOMI,Media orden,Pechuga empanizada,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c918d4bff2c6,2026-05-13,SAMI,Media orden,Pechuga empanizada,arroz + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d74775ddf3bf,2026-05-13,JULIO,Media orden,Pechuga empanizada,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5be3feb9e3b5,2026-05-13,ERIK,Media orden,Parmesanas,spaghetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+af482bbe891e,2026-05-13,ALFREDO,Media orden,Pechuga empanizada,spaghetti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d76ec82f03ec,2026-05-13,EMILY,Media orden,Pechuga empanizada,arroz + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cbfe4133de56,2026-05-13,DAVID,Media orden,Pechuga a la plancha,Verduras al vapor + pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0727bcad6d54,2026-05-13,GALILEO,Media orden,Pechuga empanizada,Espageti Verde,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+5e92975327a5,2026-05-19,ALE GRIN,Orden Completa,Pechuga empanizada,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+977b291e695e,2026-05-19,GUSTAVO,Media orden,Pechuga empanizada,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+319003f90d11,2026-05-19,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f3645342f594,2026-05-19,MIGUEL,Orden Completa,Pechuga empanizada,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+28f45a9878db,2026-05-19,ARLETTE,Orden Completa,Pechuga empanizada,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+e9655614263f,2026-05-19,GALILEO,Media orden,Pechuga empanizada,NA,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+1a1f23b7b6c5,2026-05-19,SAMI,Media orden,Pechuga empanizada,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a9847364c4d8,2026-05-19,DIEGO,Media orden,Pechuga a la plancha,espaguetti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+dfe8843d21eb,2026-05-22,DAVID,Media orden,Pechuga a la Plancha,pure de vapor y verduras a la papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4c6c0a5e63a5,2026-05-22,OBDULIO,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6779cc516491,2026-05-22,MIGUEL,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5ba74ce91148,2026-05-22,JULIO,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+266f20bcda36,2026-05-22,GUSTAVO,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+a5343e91721a,2026-05-22,ALE GRIN,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+a4b26b84f0ea,2026-05-22,ANA NOVELO,Media orden,Pechuga a la Plancha,pure de papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+afd9b343c82d,2026-05-22,ANGEL CHAN,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d215cf4ec171,2026-05-22,GALILEO,Media orden,Pasta chipotle y tiras crispy,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+044d07798d2c,2026-05-22,SAMI,Media orden,Pechuga empanizada,arroz y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d636c6584a3a,2026-05-28,MIGUEL,Media orden,Pechuga Parmesana,Espagueti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d8204e2b6072,2026-05-28,SAMI,Media orden,Chilaquiles de mole,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5070e4268bf0,2026-05-28,GUSTAVO,Media orden,pechugas rellenas de jamón y queso,Pure de papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+86b51e26970e,2026-05-28,OBDULIO,Media orden,Pechuga Parmesana,Espagueti Verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+aba1bba2a9f4,2026-05-28,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+7239d2e25ff5,2026-05-28,ALE GRIN,Media orden,pechuga rellena jamon y queso,pure de papa y frijolito,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+f0a51438e177,2026-05-28,GALILEO,Media orden,Chilaquiles de mole,Frijol refito y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e5cb2cd056c2,2026-05-28,MIGUEL NAVA,Orden Completa,pechuga rellena jamon y queso,pure de papa y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c9b31213019a,2026-05-28,ARLETTE,Media orden,CHILAQUILES DE MOLE,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6a97d5ff2b20,2026-05-29,JULIO,Media orden,Comida china,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+413a4e817c15,2026-05-29,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+6b0bc768f7fc,2026-05-29,DAVID,Media orden,Pechuga a la plancha,Verduras al vapor y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ed291e7714a9,2026-05-29,ALE GRIN,Media orden,Comida China,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+566336e26800,2026-05-29,GUSTAVO,Media orden,Comida China,Verduras al vapor y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b8843fc45b5a,2026-05-29,ALFREDO,Media orden,Milanesa Empanizada,Arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+a49a27fb13f9,2026-05-29,OBDULIO,Media orden,Comida China,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e21402d9c91b,2026-05-29,ARLETTE,,,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+b7407fb6f7b0,2026-05-29,ANA NOVELO,Media orden,Pechuga a la plancha,Verduras al vapor y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+32cccb06853e,2026-05-29,ANGEL CHAN,Media orden,Pechuga empanizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ed6f52545d03,2026-05-29,ERIK,Media orden,Parmesana,Spaguetti,,,si,,2026-12-14T10:17:24
+cd3f4fbc00b3,2026-05-29,NAOMI,Media orden,Pechuga a la plancha,Verduras al vapor y puré de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+a32f95ca57f6,2026-05-29,DIEGO,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+a10af9198bd4,2026-06-02,OBDULIO,Orden Completa,But negro,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f1d621a9bfdf,2026-06-02,MIGUEL ANGEL,Media orden,Pechuga empanizada,Espagueti verde,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9e2657fbdc35,2026-06-02,SAMI,Media orden,Pechuga empanizada,Arroz y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+bf66adf68be0,2026-06-02,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+139ee787d8b1,2026-06-02,ANGEL CHAN,Media orden,Pechuga empanizada,Arroz y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cb093eea7ce5,2026-06-16,JULIO,Media orden,PECHUGA EMPANIZADA,Pure de papa y Verduras al Vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+64179e7c6cbb,2026-06-16,DAVID,Media orden,Pechuga a la plancha,Pure de papa y Verduras al Vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+72819a51cf2a,2026-06-16,SAMI,Media orden,PECHUGA EMPANIZADA,Pure de papa + Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+358268c25453,2026-06-16,MIGUEL NAVA,Media orden,FAJITAS DE POLLO CON CHIPOTLE,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a329ceb312ee,2026-06-16,ROBERTO,Media orden,PECHUGA EMPANIZADA,pure de papa + Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+707310c33440,2026-06-16,NAOMI,Media orden,PECHUGA EMPANIZADA,Pure de papa y Verduras al Vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b7c42d34b51b,2026-06-16,DIEGO,Media orden,FAJITAS DE POLLO CON CHIPOTLE,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4d747c4b17ba,2026-06-16,ANGEL CHAN,Media orden,FAJITAS DE POLLO CON CHIPOTLE,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+a2810f76749f,2026-06-16,ALE GRIN,Media orden,FETUCHINI ALFREDO CON POLLO,frijol y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+83395d6f78ff,2026-06-16,OBDULIO,Media orden,PIERNA Y MUSLO CON MOLE,frijol y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c33e2e98e62d,2026-06-17,ALE GRIN,Media orden,Enchiladas de mole,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+08ff8c4387b0,2026-06-17,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+9a49eb08b89b,2026-06-17,ERIK,Media orden,Parmesanas,Espagueti rojo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+add7f5ed845f,2026-06-17,ARLETTE,Media orden,Enchiladas de mole,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+fb7b34c360ae,2026-06-17,MIGUEL NAVA,Media orden,pechuga empanizada,Verduras y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+685785bd1495,2026-06-17,JULIO,Media orden,pechuga empanizada,Verduras y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9f51d27a4992,2026-06-17,ALFREDO,Media orden,Pechuga empanizada,Frijol y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cbe6c1498526,2026-06-17,GUSTAVO,Media orden,pechuga empanizada,Verduras y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+15a528b88c39,2026-06-17,SAMI,Media orden,Pechuga empanizada,Pure de papa y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3987e9b23dc9,2026-06-17,DAVID,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+eef0487ebb0b,2026-06-17,NAOMI,Media orden,Pollo asado con sopa de verduras,Verduras y arroz,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+850b65890694,2026-06-29,JULIO,Media orden,Pechuga empanizada,verduras y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+eeed323603e8,2026-06-29,ALE GRIN,Promoción,pasta con cremoso de chipotle y empanizado,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ee60331904a4,2026-06-29,SAMI,Promoción,pasta con cremoso de chipotle y empanizado,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+f03259de15bb,2026-06-29,DAVID,Media orden,Pechuga a la plancha,verduras y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e004f6c2b816,2026-06-29,MIGUEL NAVA,Media orden,Pechuga a la plancha,verduras y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+2b99223cdf5c,2026-06-29,ERIK,Media orden,Parmesana,Spaguetti,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+80a2044cea5b,2026-06-29,OBDULIO,Media orden,Pechuga a la plancha,Arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+d4644fe09905,2026-06-29,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+ff9994728945,2026-07-03,SAMI,Media orden,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0ec54c2dcb50,2026-07-03,MIGUEL NAVA,Orden Completa,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9359ff944826,2026-07-03,ALFREDO,Orden Completa,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+934beca89734,2026-07-03,ALEJANDRA MAY,Media orden,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5495fb89c81a,2026-07-03,GUSTAVO,Media orden,Enchiladas suizas,pure y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+2b63368e28ca,2026-07-03,EDUARDO YAÑEZ,Media orden,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+60ad68b5495d,2026-07-03,DAVID,Orden Completa,Enchiladas suizas,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+291845610e1f,2026-07-03,ANGEL CHAN,Media orden,Enchiladas suizas,Arroz y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+7380fdf1da1e,2026-07-03,DIEGO,Media orden,Pechuga a la plancha,Arroz y Puré,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1af8ad8de93f,2026-07-09,ALE GRIN,Media orden,Empanizado de pollo,Arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9595bba6541b,2026-07-09,MIGUEL NAVA,Media orden,Pechuga empanizada,Pure y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+090d1eb7730e,2026-07-09,DAVID,Media orden,Pechuga a la plancha,Pure y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+486218ef3e09,2026-07-09,SAMI,Media orden,Empanizado de pollo,Arroz y pure,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+63c2272519fd,2026-07-09,ANGEL CHAN,Media orden,Empanizado de pollo,Arroz y Pure,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+863ebf7df10f,2026-07-09,OBDULIO,Media orden,Empanizado de pollo,Arroz y Pure,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+638a56eafa4e,2026-07-09,JULIO,Media orden,Pechuga empanizada,Pure y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b9b0f224a941,2026-07-13,ANDRÉS VENTURA,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+37520eb4bc2d,2026-07-13,ROBERTO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6bdbf602ba73,2026-07-13,MIGUEL NAVA,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3dc4eab23ea6,2026-07-13,JULIO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c6964385534b,2026-07-13,DIEGO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3b70a8671396,2026-07-13,ARLETTE,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+90958efdfbc9,2026-07-13,DAVID,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b7409eeff112,2026-07-13,ANA NOVELO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3c2b34e34b4d,2026-07-13,OBDULIO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+42832f0deef6,2026-07-13,ALFREDO,Media orden,pasta con salsa de tomate y chipotle con pollo,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ed41a246b6b0,2026-08-10,ALE GRIN,Media orden,Pechuga de pollo a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+97485bb50a19,2026-08-10,DAVID,Media orden,Pechuga a la plancha,verduras al vapor y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+95593ad05a57,2026-08-10,SAMI,Media orden,Pechuga empanizada,Espagueti Alfredo,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+bef0bdc49f49,2026-08-10,JULIO,Media orden,Pechuga empanizada,verduras al vapor y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3c77af46d006,2026-08-10,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Papas guisadas y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+458a3b82daf5,2026-08-10,OBDULIO,Media orden,Pechuga de pollo a la plancha,arroz y frijol,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+04104a2eb03b,2026-08-10,ALFREDO,Media orden,Pechuga a la plancha,verduras al vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9d460b380ff0,2026-08-10,MIGUEL NAVA,Media orden,Pechuga a la plancha,verduras al vapor y pure de papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+2ddc6b64a9ac,2026-08-10,NAOMI,Media orden,pechuga la plancha,verduras al vapor y frijol refrito,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+008cdc9463ff,2026-08-10,ITZEL,Orden Completa,Burrito de arrachera,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+95979edbd78e,2026-09-30,MIGUEL NAVA,Media orden,calabacitas gratinadas,arroz y papa guisada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+50a592cd9ced,2026-09-30,ITZEL,,,,,,si,,2026-12-14T10:17:24
+2b863a7e1258,2026-09-30,SAMI,Media orden,,,,,si,,2026-12-14T10:17:24
+e0bea03b0b60,2026-09-30,NAOMI,,,,,,si,,2026-12-14T10:17:24
+30c181838a79,2026-10-01,MIGUEL NAVA,Media orden,Calabacitas gratinadas,arroz y papa guisada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+57ca159d378a,2026-10-01,ITZEL,Media orden,Calabacitas gratinadas,papa cocida y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+88251a0b5924,2026-10-01,NAOMI,Media orden,picadillo ala jardinera,Arroz y frijol,Efectivo,GOURMET,si,,2026-12-14T10:17:24
+d0a8f3715c38,2026-10-01,DIEGO,Media orden,Alambre de Pollo,Frijol y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+fa2214d13ef5,2026-10-01,SAMI,Media orden,Pechuga de pollo empanizada,sopa fría,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+4a22691991ea,2026-10-01,JULIO,Orden Completa,Pechuga de pollo empanizada,papa cocida y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d326af53714c,2026-10-01,DAVID,Media orden,Pechuga a la plancha,papa cocida y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5fb4f2c62e09,2026-10-12,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+c310763673f2,2026-10-12,SAMI,Orden Completa,Pechuga empanizada,Sopa fria,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0a6235ceeebc,2026-10-20,ITZEL,Media orden,Tortitas de papa,Verduras al vapor y enslada de lechuga,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+12565dec71a4,2026-10-20,ALE GRIN,Media orden,Alambre de pollo,arroz y vegetales,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+39c646bb73dd,2026-10-20,ANDRÉS VENTURA,Media orden,Pechuga empanizada,arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4788a0e9948e,2026-10-20,GUSTAVO,Media orden,Pechuga empanizada,arroz y vegetales,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+68b262754409,2026-10-20,SAMI,Media orden,Pechuga a la plancha,arroz y vegetales,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+658b3adf7fa4,2026-10-20,MIGUEL NAVA,Media orden,Alambre de pollo,arroz y vegetales,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cd04261fe002,2026-10-20,ANGEL CHAN,Media orden,Pechuga empanizada,arroz y vegetales,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+dcde7785f32a,2026-10-20,DAVID,Media orden,Pechuga a la plancha,papa cocida y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b637ed8e4f3b,2026-10-20,NAOMI,Media orden,Tortitas de papa,verduras al vapor y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ad8eaca3c6c8,2026-10-27,ROBERTO,Media orden,Pechuga a la plancha,papa y arroz,Efectivo,GRUPO LAPA,si,,2026-12-14T10:17:24
+45428583334b,2026-10-27,ALFREDO,Media orden,Pechuga Empanizada,Arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3346674395be,2026-10-27,SAMI,Media orden,Alambre de pollo,Arroz y ensalada de lechuga,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b250f2e4f43f,2026-10-27,NAOMI,Media orden,Alambre de pollo,Verduras al vapor y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+17f3cd8c53d1,2026-10-27,ALE GRIN,Media orden,alambre de pollo,verduras x2,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4726fcb52140,2026-10-27,DAVID,Media orden,Pechuga a la plancha,papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0829a010c19d,2026-10-27,OBDULIO,Media orden,alambre de pollo,verduras x3,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+bd24607b6a0e,2026-10-27,JULIO,Media orden,Pechuga Empanizada,papa y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e16f72b431df,2026-10-27,OBDULIO,,,,,,si,,2026-12-14T10:17:24
+432e74a17c7c,2026-11-03,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Papas guisadas y frijoles,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4c8d432f4d54,2026-11-03,SAMI,Media orden,Alambre de pollo,arroz y ensalada de lechuga,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+99aa12f9082c,2026-11-03,DAVID,Media orden,Pechuga a la plancha,papa guisada y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+dc95f5c1ce27,2026-11-03,ALE GRIN,Media orden,Fajitas de pollo,verduras al vapor y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9af01a6c99a4,2026-11-03,DIEGO,Media orden,Alambre de pollo,Ensalada y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b083b6586364,2026-11-03,ALFREDO,Media orden,Pechuga empanizada,ARROZ Y FRIJOLITO,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+fe2fd45885dd,2026-11-03,JULIO,Media orden,Pechuga empanizada,papa guisada y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+13774da22fb0,2026-11-10,ITZEL,Media orden,Alambre de Pollo,Papas guisadas y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0c6cadeab661,2026-11-10,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Papas guisadas y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+36c08d1fbbe8,2026-11-10,DIEGO,Media orden,Alambre de Pollo,Ensaldasa y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+92af15bbf92c,2026-11-10,JULIO,Media orden,Alambre de Pollo,Verduras y papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+dbebbb6bbfd5,2026-11-10,SAMI,Media orden,Alambre de Pollo,Arroz y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ee1edf58bb32,2026-11-10,DAVID,Media orden,Pechuga a la plancha,Papas guisadas y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d41a09fc9659,2026-11-10,ALE GRIN,Media orden,but,arroz y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0473b28d48cf,2026-11-10,ALFREDO,Media orden,Pechuga Empanizado,frijol y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+917c9d1f9e98,2026-11-11,MIGUEL NAVA,Media orden,Pechuga de pollo a la parmesana,arroz y papas guisadas,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+3872779955de,2026-11-11,DAVID,Media orden,Pechuga a la plancha,arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6c30f16be5b7,2026-11-11,ARLETTE,Media orden,Alambre de pollo,papas guisadas y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e4e38f28fcb9,2026-11-11,ALE GRIN,Media orden,alambre de puerco,arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+6a4ca28f4263,2026-11-11,SAMI,Media orden,Alambre de pollo,arroz y papas guisadas,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+48730ce677d5,2026-11-11,DIEGO,,,Tortillitas :),,GRUPO LAPA,si,,2026-12-14T10:17:24
+630583facefc,2026-11-11,ANGEL CHAN,Media orden,Pechuga de pollo empanizada,verduras al vapor y papa cocida,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9ef1bc6fbdeb,2026-11-12,MIGUEL NAVA,Media orden,Alambre de pollo,espaguetti rojo y papa,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+68081fbf9977,2026-11-12,ITZEL,Media orden,Alambre de pollo,Papa y spagueti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+407eb7b78e56,2026-11-12,SAMI,Media orden,Pechuga de pollo Empanizadas,Arroz y espaguetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+775793d1f912,2026-11-12,DAVID,Media orden,Fajitas de pollo,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0fb6bfcfddbe,2026-11-12,ANGEL CHAN,Media orden,Alambre de pollo,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b6ccc9f6f594,2026-11-12,OBDULIO,Media orden,Alambre de pollo,frijol y espaguetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d42e1df523b6,2026-11-12,ALE GRIN,Media orden,Pechuga de pollo Empanizada,frijol y espaguetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c30771c458b2,2026-11-12,JULIO,Media orden,Alambre de pollo,Verduras y spagueti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+eed8944ca3a1,2026-11-12,ALFREDO,Media orden,Pechuga empanizada,Frijol y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+04dc9524652a,2026-11-17,ROBERTO,Media orden,Alambre de pollo,Papa cocida y Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+57f1549cea39,2026-11-17,OBDULIO,Media orden,Fettuccini a la Carbonara con pollo a la plancha,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+fb103adb3c55,2026-11-17,SAMI,Media orden,Pechuga a la plancha,Papa cocida y Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c46d75b58144,2026-11-17,JULIO,Media orden,Alambre de pollo,Papa cocida y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+31e944629245,2026-11-17,ANGEL CHAN,Media orden,Alambre de pollo,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e34f79448880,2026-11-17,ALFREDO,Media orden,Alambre de pollo,arroz y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+f1dac481716e,2026-11-17,DAVID,Media orden,Pechuga a la plancha,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+94bbffd7ff69,2026-11-17,DIEGO,Media orden,Alambre de pollo,Frijol y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+2a588e6fc70f,2026-11-17,ALE GRIN,Media orden,Enchiladas suizas,Arroz y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e3f627e5c8cd,2026-11-18,OBDULIO,Media orden,Pechuga empanizada de pollo,Papas guisadas y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ebd4458a157e,2026-11-18,MIGUEL NAVA,Media orden,Pechuga a la plancha,Arroz y papas guisadas,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1486591db6bc,2026-11-18,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Papas guisadas y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+19f1ec83c964,2026-11-18,SAMI,Media orden,Pechuga empanizada de pollo,Sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+01ccbda97cfb,2026-11-18,ROBERTO,Media orden,Alambre de pollo,Papas guisadas y Arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4f01547b71e0,2026-11-18,ALFREDO,Media orden,Pechuga empanizada,FRIJOL Y ARROZ,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+8335979a3673,2026-11-18,DAVID,Media orden,Pechuga a la plancha,FRIJOL Y ARROZ,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+0d3a5eb6cf70,2026-11-19,ANDRÉS VENTURA,Media orden,Pechuga empanizada,Frijoles y papa guisada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1ab7d37a67ec,2026-11-19,MIGUEL NAVA,Media orden,Alambre pollo,Espagueti rojo y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ced6c646c922,2026-11-19,ANGEL CHAN,Media orden,Alambre pollo,arroz y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+90588b0427b9,2026-11-19,ALE GRIN,Media orden,Fajitas de pollo,arroz y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+4f0e1f0338f7,2026-11-19,OBDULIO,Media orden,Lomitos de Valladolid,Verduras al vapor y Ensalada de lechuga,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+92c9f8ce2a95,2026-11-19,DIEGO,Media orden,alambre pollo,Frijol y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ebc19a46dd7e,2026-11-19,DAVID,Media orden,Pechuga a la plancha,Verduras al vapor y papa guisada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c5c062f6280c,2026-11-23,OBDULIO,Media orden,Ensalada César,N/A,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+dee47de6a930,2026-11-23,MIGUEL NAVA,Media orden,Alambre de pollo,Espaguetti y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cc59dcd2f448,2026-11-23,GUSTAVO,Media orden,Alambre de pollo,Espaguetti y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+175559beec32,2026-11-23,ROBERTO,Media orden,Empanizado,Papas y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+607264f66d06,2026-11-23,ALE GRIN,Media orden,burrito de pollo,arroz y lechuga,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+bec4a5772d9d,2026-11-23,SAMI,Media orden,Alambre de pollo,Espaguetti y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c35aca637c49,2026-11-23,JULIO,Media orden,Empanizado,Espaguetti y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+ccf16eef9921,2026-11-27,ROBERTO,Media orden,alambre de pollo,Arroz y spaghetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e08c553ac5d5,2026-11-27,OBDULIO,Media orden,Pechuga a la plancha,Arroz y spaghetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9656b4c5c892,2026-11-27,ALE GRIN,Media orden,alambre de pollo,Arroz y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+99b1325f9263,2026-11-27,MIGUEL NAVA,Media orden,alambre de pollo,doble spaghetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+9dd4a315c995,2026-11-27,DAVID,Media orden,Pechuga a la plancha,Papa Cocida y verduras al vapor,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+b06ae78ab6e1,2026-11-27,DIEGO,Media orden,alambre de pollo,spaguetti rojo y ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+687c3d7b2af2,2026-12-03,DAVID,Media orden,Pechuga a la plancha,papa guisada y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+82737685adbf,2026-12-03,ANDRÉS VENTURA,Media orden,Pechuga empanizada,papa guisada y frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+5e3a993b1c77,2026-12-03,JULIO,Media orden,Alambre de pollo,verduras y spagueti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1325b7f44252,2026-12-03,SAMI,Media orden,Pechuga empanizada,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+f9b5ceb60c4d,2026-12-03,ITZEL,Media orden,Pechuga empanizada,papa guisada y verduras,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+411c74abd79a,2026-12-03,DIEGO,Media orden,Enchiladas Poblanas,Frijol y Ensalada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+d19e2a90aed3,2026-12-03,ARLETTE,Media orden,Alambre de pollo,verduras y papa guisada,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+119c0fa602e7,2026-12-03,ALFREDO,Media orden,empanizado,frijol y arroz,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+e63433138352,2026-12-03,GUSTAVO,Media orden,Alambre de pollo,verduras y spagueti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+cca0f90cdf8f,2026-12-09,ANDRÉS VENTURA,Media orden,Pechuga a la plancha,sopa fria,Transferencia,GOURMET,si,,2026-12-14T10:17:24
+420c6cfef34f,2026-12-09,SAMI,Media orden,Alambre de pollo,Arroz y spaghetti rojo,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+1901b2518295,2026-12-09,ALE GRIN,Promoción,2x1 pastas: 1 carbonara y 1 chipotle,,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+19c2c3960c48,2026-12-09,OBDULIO,Media orden,Pechuga Empanizada,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
+c8b031571af1,2026-12-09,ALFREDO,Media orden,Pechuga Empanizada,Arroz y Frijol,Transferencia,GRUPO LAPA,si,,2026-12-14T10:17:24
